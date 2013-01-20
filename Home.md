@@ -2,7 +2,7 @@
 eQtlBma is a package implementing statistical methods aiming at detecting eQTLs jointly in multiple subgroups (e.g. tissues). More details in the preprint available on arXiv ([Flutre _et al_](http://arxiv.org/abs/1212.4786), see also [Wen & Stephens](http://arxiv.org/abs/1111.1210) and [Wen](http://arxiv.org/abs/1208.4621)).
 
 ## Installation
-First you need to retrieve the code, whether by [downloading a tagged release](https://github.com/timflutre/eqtlbma/tags) as a compressed archive (most users would do this), or by cloning the whole repository (only if you want to contribute to the code).
+First you need to retrieve the code, whether by [downloading a tagged release](https://github.com/timflutre/eqtlbma/tags) as a compressed archive (most users would do this), or by cloning the whole repository (only if you want to contribute to the code, requires to run "autoreconf" first to create the "configure" script).
 
 Then, it should be possible to install the package easily with the following commands:
 `tar xzvf eqtlbma-1.0.tar.gz; cd eqtlbma-1.0; ./configure; make; make check; make install`
