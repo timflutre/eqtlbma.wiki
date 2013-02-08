@@ -24,6 +24,8 @@ Note that the manual doesn't describe the methods in details. Read the [preprint
 For anything related to the package, be sure first to read the manual as well as its FAQ. If this doesn't answer your question(s), you can [add an issue](https://github.com/timflutre/eqtlbma/issues) on Github or contact us directly.
 
 ## NEWS
+_See the [NEWS file](https://github.com/timflutre/eqtlbma/blob/master/NEWS) in the repository._
+* 8/2/2013: v1.1
 * 16/1/2013: first public release (v1.0)
 
 ## Authors
