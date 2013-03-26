@@ -3,14 +3,14 @@ eQtlBma is a package implementing statistical methods aiming at detecting [eQTLs
 
 ## Installation
 You can retrieve the code by:
-* [downloading a tagged release](https://github.com/timflutre/eqtlbma/tags) (`.zip` or `.tar.gz`, best solution for most people);
+* [downloading the latest tagged release](https://github.com/timflutre/eqtlbma/tags) (`.zip` or `.tar.gz`, best solution for most people);
 * or [downloading the latest version of the "master" branch](https://github.com/timflutre/eqtlbma/archive/master.zip) (`.zip`, new features but potentially less stable);
 * or cloning the whole repository (useful only if you want to contribute to the code).
 
 Then, it should be possible to easily install the package with the following commands:
 `tar xzvf eqtlbma-1.0.tar.gz; cd eqtlbma-1.0; ./configure; make; make check; make install`
 
-If you have any trouble while doing this, it's likely not due to the package itself. Indeed, it uses the GNU Build System ([Autotools](http://www.gnu.org/software/autoconf/manual/autoconf.html#The-GNU-Build-System)) in order to be portable. Therefore, any error may rather be due to the fact that your system has versions of the Autotools that are a bit too old, or you didn't provide enough options required for a successful compilation of the code (e.g. when the [GSL](http://www.gnu.org/software/gsl/) is not found). To solve this, upgrade your system and/or read the [`INSTALL`](https://github.com/timflutre/eqtlbma/blob/master/INSTALL) file.
+If you have any trouble while doing this, it's likely not due to the package itself. Indeed, it uses the GNU Build System ([Autotools](http://www.gnu.org/software/autoconf/manual/autoconf.html#The-GNU-Build-System)) in order to be portable. Therefore, any error may rather be due to the fact that your system has versions of the Autotools that are a bit too old, or you didn't provide enough options required for a successful compilation and linking of the code (e.g. when the [GSL](http://www.gnu.org/software/gsl/) >= v1.15 and/or [ZLIB](http://www.zlib.net/) >= v1.2.6 are not found). To solve this, upgrade your system and/or read the [`INSTALL`](https://github.com/timflutre/eqtlbma/blob/master/INSTALL) file.
 
 Note that the package should work well on any Linux system, but has been tested neither on Mac OS nor Windows.
 
