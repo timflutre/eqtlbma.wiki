@@ -27,7 +27,7 @@ For anything related to the package, be sure first to read the manual as well as
 
 ## NEWS
 _See the [`NEWS`](https://github.com/timflutre/eqtlbma/blob/master/NEWS) file for more details._
-* 26/03/2013: v1.2
+* 27/03/2013: v1.2
 * 08/02/2013: v1.1
 * 16/01/2013: v1.0 (first public release)
 
