@@ -1,5 +1,5 @@
 ## Overview
-eQtlBma is a package implementing statistical methods aiming at detecting [eQTLs](http://en.wikipedia.org/wiki/Expression_quantitative_trait_loci) jointly in multiple subgroups (e.g. tissues). See the preprint available on arXiv ([Flutre _et al_](http://arxiv.org/abs/1212.4786), see also [Wen & Stephens](http://arxiv.org/abs/1111.1210) and [Wen](http://arxiv.org/abs/1208.4621)).
+eQtlBma is a package implementing Bayesian statistical methods aiming at detecting [eQTLs](http://en.wikipedia.org/wiki/Expression_quantitative_trait_loci) jointly in multiple subgroups (e.g. tissues). See the article by [Flutre _et al_](http://dx.doi.org/10.1371/journal.pgen.1003486) (see also the preprints by [Wen & Stephens](http://arxiv.org/abs/1111.1210) and [Wen](http://arxiv.org/abs/1208.4621)).
 
 ## Installation
 You can retrieve the code by:
@@ -20,7 +20,7 @@ Thanks to the GNU Build System, it's easy to access the manual of the package in
 * by opening `doc/manual_eqtlbma.pdf` with any pdf viewer (after running `make pdf`);
 * by opening `doc/manual_eqtlbma.html/index.html` with any internet browser (after running `make html`).
 
-Note that the manual doesn't describe the methods in details. Read the [preprint](http://arxiv.org/abs/1212.4786) instead.
+Note that the manual doesn't describe the methods in details. Read the [article](http://dx.doi.org/10.1371/journal.pgen.1003486) instead.
 
 ## Troubleshooting
 For anything related to the package, be sure first to read the manual as well as its FAQ. If this doesn't answer your question(s), you can [add an issue](https://github.com/timflutre/eqtlbma/issues) on Github or contact us directly.
