@@ -1,5 +1,5 @@
 ## Overview
-eQtlBma is a package implementing Bayesian statistical methods aiming at detecting [eQTLs](http://en.wikipedia.org/wiki/Expression_quantitative_trait_loci) jointly in multiple subgroups (e.g. tissues). See the article by [Flutre _et al_](http://dx.doi.org/10.1371/journal.pgen.1003486) (see also the preprints by [Wen & Stephens](http://arxiv.org/abs/1111.1210) and [Wen](http://arxiv.org/abs/1208.4621)).
+eQtlBma is a package implementing Bayesian statistical methods aiming at detecting [eQTLs](http://en.wikipedia.org/wiki/Expression_quantitative_trait_loci) jointly in multiple subgroups (e.g. tissues). See the [article](http://dx.doi.org/10.1371/journal.pgen.1003486) by Flutre _et al_ (PLoS Genetics, 2013) for the multiple-tissue eQTL study. See the article by Wen & Stephens (Annals of Applied Statistics, 2013) for details on the computations of the Bayes Factor as well as applications on GWAS meta-analysis and multi-population eQTL study. See the article by Wen (Biometrics, to appear) for the model handling LD, that is multiple-SNP, multiple-tissue model ([sbams](https://github.com/xqwen/sbams) software).
 
 ## Installation
 You can retrieve the code by:
@@ -26,7 +26,7 @@ Thanks to the GNU Build System, it's easy to access the manual of the package in
 * by opening `doc/manual_eqtlbma.pdf` with any pdf viewer (after running `make pdf`);
 * by opening `doc/manual_eqtlbma.html/index.html` with any internet browser (after running `make html`).
 
-Note that the manual doesn't describe the methods in details. Read the [article](http://dx.doi.org/10.1371/journal.pgen.1003486) instead.
+Note that the manual doesn't describe the methods in details. Instead, read the articles cited above.
 
 ## Troubleshooting
 For anything related to the package, be sure first to read the manual as well as its FAQ. If this doesn't answer your question(s), you can [add an issue](https://github.com/timflutre/eqtlbma/issues) on Github or contact us directly.
@@ -40,6 +40,6 @@ _See the [`NEWS`](https://github.com/timflutre/eqtlbma/blob/master/NEWS) file fo
 
 ## Authors
 * [Timothée Flutre](http://openwetware.org/wiki/User:Timothee_Flutre) (University of Chicago)
-* [Xiaoquan Wen](http://www.sph.umich.edu/iscr/faculty/profile.cfm?uniqname=xwen) (University of Michigan)
+* [Xiaoquan Wen](http://www-personal.umich.edu/~xwen/) (University of Michigan)
 
 Please let us know if you want to substantially contribute to the code and fork the repository.
