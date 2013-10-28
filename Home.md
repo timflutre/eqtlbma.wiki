@@ -18,7 +18,7 @@ If the installation error persists, maybe you didn't provide enough options requ
 * If you installed a new version of ZLIB in a custom location (e.g. in /usr/local/lib), you can specify it during the installation: `./configure LDFLAGS=-L/usr/local/lib`.
 * If you want to run the tests successfully with `make check`, you will need [R](http://www.r-project.org/) >= 2.15.
 
-Note that the package should work well on any Linux system (say, a computer cluster under Red Hat, a laptop under Ubuntu), but has been tested neither on Mac OS nor Windows.
+In terms of portability, the compilation and installation of the package should work well on any Linux system (say, a computer cluster under Red Hat, a laptop under Ubuntu). Starting with version 1.2.1, the package should also work on Mac OS X (except `make check`) but beforehand you need to install [xcode](https://developer.apple.com/xcode/) as well as all the other required packages (gsl, zlib, autotools). Note that the package has not been tested on Windows and we don't plan to do so.
 
 ## Usage
 Thanks to the GNU Build System, it's easy to access the manual of the package in different ways:
@@ -34,7 +34,7 @@ For anything related to the package, be sure first to read the manual as well as
 ## NEWS
 _See the [`NEWS`](https://github.com/timflutre/eqtlbma/blob/master/NEWS) file for more details._
 * v1.3 is underway
-* 28/03/2013: v1.2
+* 28/03/2013: v1.2 (v1.2.1 made on 28/10/2013 is the same as v1.2 with small changes for Mac OS X)
 * 08/02/2013: v1.1
 * 16/01/2013: v1.0 (first public release)
 
