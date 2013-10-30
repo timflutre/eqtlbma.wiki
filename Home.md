@@ -1,24 +1,36 @@
 ## Overview
-eQtlBma is a package implementing Bayesian statistical methods aiming at detecting [eQTLs](http://en.wikipedia.org/wiki/Expression_quantitative_trait_loci) jointly in multiple subgroups (e.g. tissues). See the [article](http://dx.doi.org/10.1371/journal.pgen.1003486) by Flutre _et al_ (PLoS Genetics, 2013) for the multiple-tissue eQTL study. See the article by Wen & Stephens (Annals of Applied Statistics, 2013) for details on the computations of the Bayes Factor as well as applications on GWAS meta-analysis and multi-population eQTL study ([mesh](https://github.com/xqwen/mesh) software). See the article by Wen (Biometrics, to appear) for the model handling LD, that is multiple-SNP, multiple-tissue model ([sbams](https://github.com/xqwen/sbams) software).
+The eQtlBma package implements Bayesian statistical methods to detect [eQTLs](http://en.wikipedia.org/wiki/Expression_quantitative_trait_loci) jointly in multiple subgroups (e.g. tissues). One key aspect of the model is to borrow information across subgroups: the effects of a given SNP in all subgroups are assumed to come from the same underlying distribution.
 
-## Installation
-You can retrieve the code by:
+## Context
+* The statistical framework was developed by Xiaoquan (William) Wen in his PhD [thesis](http://stephenslab.uchicago.edu/MSpapers/WenThesis.pdf) with Matthew Stephens at the University of Chicago.
+* The [article](http://dx.doi.org/10.1371/journal.pgen.1003486) by Flutre _et al_ (PLoS Genetics, 2013) applied this framework on a multiple-tissue eQTL data set. It assumed at most one eQTL per gene, but also used the hierarchical model borrowing information across genes, thereby allowing to estimate the amount of eQTL sharing between subgroups.
+* See the article by Wen & Stephens (Annals of Applied Statistics, 2013) for details on the computations of the Bayes factor as well as applications on GWAS meta-analysis ([mesh](https://github.com/xqwen/mesh) software) and multi-population eQTL study (assuming at most one eQTL per gene).
+* See the article by Wen (Biometrics, to appear) for the model which still jointly analyzes several subgroups, but also allows for multiple eQTLs per gene ([sbams](https://github.com/xqwen/sbams) software).
+
+## Download
+You can retrieve the code of the eQtlBma package by:
 * [downloading the latest tagged release](https://github.com/timflutre/eqtlbma/tags) (`.zip` or `.tar.gz`, best solution for most people);
 * or [downloading the latest version of the "master" branch](https://github.com/timflutre/eqtlbma/archive/master.zip) (`.zip`, new features but potentially less stable);
 * or cloning the whole repository (useful only if you want to contribute to the code).
 
-Then, it should be possible to easily install the package with the following commands:
-`tar xzvf eqtlbma-1.0.tar.gz; cd eqtlbma-1.0; ./configure; make; make check; make install`
+## Installation
+On a recent Linux system, it should be straightforward to install the package with the following commands:
+`tar xzvf eqtlbma-1.0.tar.gz; cd eqtlbma-1.0; ./configure; make; make check; sudo make install`
 
-If you have any trouble while doing this, it's likely not due to the package itself. Indeed, it uses the GNU Build System ([Autotools](http://www.gnu.org/software/autoconf/manual/autoconf.html#The-GNU-Build-System)) in order to be portable. Therefore, any error may rather be due to the fact that your system has versions of the Autotools that are a bit too old. For instance, installing eQtlBma works with [Autoconf](https://www.gnu.org/software/autoconf/) v >= 2.69, [Automake](https://www.gnu.org/software/automake/) v >= 1.13.1, [Libtool](https://www.gnu.org/software/libtool/) v >= 2.4.2 and [Texinfo](https://www.gnu.org/software/texinfo/) v >= 1.174. To solve this, upgrade your system.
+If you have any trouble while doing this, it's likely not due to the package itself. Indeed, it uses the GNU Build System ([Autotools](http://www.gnu.org/software/autoconf/manual/autoconf.html#The-GNU-Build-System)) in order to be portable. Therefore, any error may rather be due to the fact that your system has versions of the Autotools that are a bit too old. For instance, installing eQtlBma works with [Autoconf](https://www.gnu.org/software/autoconf/) v >= 2.69, [Automake](https://www.gnu.org/software/automake/) v >= 1.13.1, [Libtool](https://www.gnu.org/software/libtool/) v >= 2.4.2 and [Texinfo](https://www.gnu.org/software/texinfo/) v >= 4.8. Thus you may have to start by upgrading these softwares on your system.
 
-If the installation error persists, maybe you didn't provide enough options required for a successful compilation and linking of the code, e.g. when the [GSL](http://www.gnu.org/software/gsl/) >= v1.15 and/or [ZLIB](http://www.zlib.net/) >= v1.2.6 are not found. To solve this, read the [`INSTALL`](https://github.com/timflutre/eqtlbma/blob/master/INSTALL) file, or the tips below:
+Then, if you still get an error, it's maybe because you didn't provide enough options required for a successful compilation and linking of the code, e.g. when the [GSL](http://www.gnu.org/software/gsl/) >= v1.15 and/or [ZLIB](http://www.zlib.net/) >= v1.2.6 are not found. You can also read the [`INSTALL`](https://github.com/timflutre/eqtlbma/blob/master/INSTALL) file, and look at the tips below:
 
 * If you don't have administrator rights on the machine, you can install the package in your own home: `./configure --prefix=$HOME`.
-* If you installed a new version of ZLIB in a custom location (e.g. in /usr/local/lib), you can specify it during the installation: `./configure LDFLAGS=-L/usr/local/lib`.
+* If you installed a new version of ZLIB or GSL in a custom location (e.g. in /usr/local/lib), you can specify it during the installation: `./configure LDFLAGS=-L/usr/local/lib`.
 * If you want to run the tests successfully with `make check`, you will need [R](http://www.r-project.org/) >= 2.15.
 
-In terms of portability, the compilation and installation of the package should work well on any Linux system (say, a computer cluster under Red Hat, a laptop under Ubuntu). Starting with version 1.2.1, the package should also work on Mac OS X (except `make check`) but beforehand you need to install [xcode](https://developer.apple.com/xcode/) as well as all the other required packages (gsl, zlib, autotools). Note that the package has not been tested on Windows and we don't plan to do so.
+## Portability
+The compilation and installation of the package should work well on any Linux system (say, a computer cluster under Red Hat, a laptop under Ubuntu, etc).
+
+Starting with version 1.2.1, the package should also work on Mac OS X (except `make check`), but beforehand you need to install [xcode](https://developer.apple.com/xcode/) with gcc >= 4.1.2 and make >= 3.81, as well as all the other packages mentioned above (autoconf, automake, libtool, texinfo, gsl, zlib). These softwares can be installed manually or by using [Homebrew](http://brew.sh/).
+
+The package has not been tested on Windows and we don't plan to do so in the near future, but let us know if you succeed.
 
 ## Usage
 Thanks to the GNU Build System, it's easy to access the manual of the package in different ways:
@@ -39,7 +51,7 @@ _See the [`NEWS`](https://github.com/timflutre/eqtlbma/blob/master/NEWS) file fo
 * 16/01/2013: v1.0 (first public release)
 
 ## Authors
-* [Timothée Flutre](http://openwetware.org/wiki/User:Timothee_Flutre) (University of Chicago)
+* [Timothée Flutre](http://openwetware.org/wiki/User:Timothee_Flutre) (University of Chicago, INRA)
 * [Xiaoquan Wen](http://www-personal.umich.edu/~xwen/) (University of Michigan)
 
 Please let us know if you want to substantially contribute to the code and fork the repository.
