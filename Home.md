@@ -46,7 +46,9 @@ For anything related to the package, be sure first to read the manual as well as
 ## NEWS
 _See the [`NEWS`](https://github.com/timflutre/eqtlbma/blob/master/NEWS) file for more details._
 * v1.3 is underway
-* 28/03/2013: v1.2 (v1.2.1 made on 28/10/2013 is the same as v1.2 with small changes for Mac OS X)
+* 21/11/2013: v1.2.2 (minor bug fix to version 1.2)
+* 28/10/2013: V1.2.1 (small changes to version 1.2 for Mac OS X)
+* 28/03/2013: v1.2
 * 08/02/2013: v1.1
 * 16/01/2013: v1.0 (first public release)
 
