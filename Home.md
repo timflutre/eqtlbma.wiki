@@ -10,8 +10,8 @@ The eQtlBma package implements Bayesian statistical methods to detect [eQTLs](ht
 ## Download
 You can retrieve the code of the eQtlBma package by:
 * [downloading the latest tagged release](https://github.com/timflutre/eqtlbma/tags) (`.zip` or `.tar.gz`, best solution for most people);
-* or [downloading the latest version of the "master" branch](https://github.com/timflutre/eqtlbma/archive/master.zip) (`.zip`, new features but potentially less stable);
-* or cloning the whole repository (useful only if you want to contribute to the code).
+* or [downloading the latest version of the "master" branch](https://github.com/timflutre/eqtlbma/archive/master.zip) (`.zip`, other branches are also available, they can be less stable as they contain new, not yet published features);
+* or [cloning the whole repository](http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository) (useful mostly if you want to contribute to the code).
 
 ## Installation
 On a recent Linux system, it should be straightforward to install the package with the following commands:
@@ -45,7 +45,7 @@ For anything related to the package, be sure first to read the manual as well as
 
 ## NEWS
 _See the [`NEWS`](https://github.com/timflutre/eqtlbma/blob/master/NEWS) file for more details._
-* v1.3 is underway (handle missing phenotypes, use OpenMP, refactor code, etc)
+* v1.3 is underway (handle missing phenotypes, use OpenMP, refactor code, etc; see [dev](https://github.com/timflutre/eqtlbma/tree/dev) branch)
 * 21/11/2013: v1.2.2 (minor bug fix to version 1.2)
 * 28/10/2013: V1.2.1 (small changes to version 1.2 for Mac OS X)
 * 28/03/2013: v1.2
