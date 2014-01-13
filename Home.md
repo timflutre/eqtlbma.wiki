@@ -14,7 +14,7 @@ You can retrieve the code of the eQtlBma package by:
 * or [cloning the whole repository](http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository) (useful mostly if you want to contribute to the code).
 
 ## Installation
-On a recent Linux system, it should be straightforward to install the package with the following commands:
+On a recent [GNU/Linux](https://en.wikipedia.org/wiki/Linux) operating system, it should be straightforward to install the package with the following commands:
 `tar xzvf eqtlbma-1.0.tar.gz; cd eqtlbma-1.0; ./configure; make; make check; sudo make install`
 
 If you have any trouble while doing this, it's likely not due to the package itself. Indeed, it uses the GNU Build System ([Autotools](http://www.gnu.org/software/autoconf/manual/autoconf.html#The-GNU-Build-System)) in order to be portable. Therefore, any error may rather be due to the fact that your system has versions of the Autotools that are a bit too old. For instance, installing eQtlBma works with [Autoconf](https://www.gnu.org/software/autoconf/) version >= 2.69, [Automake](https://www.gnu.org/software/automake/) >= 1.13.1, [Libtool](https://www.gnu.org/software/libtool/) >= 2.4.2 and [Texinfo](https://www.gnu.org/software/texinfo/) >= 4.8. Thus you may have to start by upgrading these softwares on your system. If you use a version of eQtlBma < 1.3, see also [this patch](https://github.com/timflutre/eqtlbma/wiki/patches-for-versions---1.3).
@@ -26,9 +26,9 @@ Then, if you still get an error, it's maybe because you didn't provide enough op
 * If you want to run the tests successfully with `make check`, you will need [R](http://www.r-project.org/) >= 2.15 (notably for `paste0`).
 
 ## Portability
-The compilation and installation of the package should work well on any Linux system (say, a computer cluster under Red Hat, a laptop under Ubuntu, etc).
+The compilation and installation of the package should work well on any GNU/Linux system (say, a computer cluster under Red Hat, a laptop under Ubuntu, etc).
 
-Starting with version 1.2.1, the C++ code can be compiled on Mac OS X >= 10.6.8, but beforehand you need to install [Xcode](https://developer.apple.com/xcode/) with gcc >= 4.1.2 and make >= 3.81, as well as all the other packages mentioned above (autoconf, automake, libtool, texinfo, gsl, zlib). These softwares can be installed manually or by using [Homebrew](http://brew.sh/). To use the bash scripts, you also need the [GNU getopt](http://software.frodo.looijaard.name/getopt/download.php) for Mac OS X (which first requires installing [GNU gettext](https://www.gnu.org/software/gettext/)).
+Starting with version 1.2.1, the C++ code can be compiled on Mac OS X (tested with version >= 10.6.8), but beforehand you need to install [Xcode](https://developer.apple.com/xcode/) with gcc >= 4.1.2 and make >= 3.81, as well as all the other packages mentioned above (autoconf, automake, libtool, texinfo, gsl, zlib). These softwares can be installed manually or by using [Homebrew](http://brew.sh/). To use the bash scripts, you also need the [GNU getopt](http://software.frodo.looijaard.name/getopt/download.php) for Mac OS X (which first requires installing [GNU gettext](https://www.gnu.org/software/gettext/)).
 
 The package has not been tested on Windows and we don't plan to do so in the near future, but let us know if you succeed.
 
