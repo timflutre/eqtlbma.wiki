@@ -28,7 +28,7 @@ Then, if you still get an error, it's maybe because you didn't provide enough op
 ## Portability
 The compilation and installation of the package should work well on any GNU/Linux system (say, a computer cluster under Red Hat, a laptop under Ubuntu, etc).
 
-Starting with version 1.2.1, the C++ code can be compiled on Mac OS X (tested with version >= 10.6.8), but beforehand you need to install [Xcode](https://developer.apple.com/xcode/) with gcc >= 4.1.2 and make >= 3.81, as well as all the other packages mentioned above (autoconf, automake, libtool, texinfo, gsl, zlib). These softwares can be installed manually or by using [Homebrew](http://brew.sh/). To use the bash scripts, you also need the [GNU getopt](http://software.frodo.looijaard.name/getopt/download.php) for Mac OS X (which first requires installing [GNU gettext](https://www.gnu.org/software/gettext/)).
+Starting with version 1.2.1, the C++ code can be compiled on Mac OS X (tested with version >= 10.6.8), but beforehand you need to install [Xcode](https://developer.apple.com/xcode/) with gcc >= 4.1.2 and make >= 3.81, as well as all the other packages mentioned above (autoconf, automake, libtool, texinfo, gsl, zlib). These softwares can be installed [manually](https://github.com/timflutre/eqtlbma/wiki/Install-eQtlBma-on-Mac-OS) or by using [Homebrew](http://brew.sh/). To use the bash scripts, you also need the [GNU getopt](http://software.frodo.looijaard.name/getopt/download.php) for Mac OS X (which first requires installing [GNU gettext](https://www.gnu.org/software/gettext/)).
 
 The package has not been tested on Windows and we don't plan to do so in the near future, but let us know if you succeed.
 
