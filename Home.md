@@ -1,5 +1,5 @@
 ## Overview
-The eQtlBma package implements Bayesian statistical methods to detect [eQTLs](http://en.wikipedia.org/wiki/Expression_quantitative_trait_loci) jointly in multiple subgroups (e.g. tissues). Key features are to borrow information across subgroups, to explicitly model heterogeneity (qualitatively and quantitatively), and to borrow information across genes to estimate hyper-parameters from the data ("empirical Bayes").
+The eQtlBma package implements Bayesian statistical methods to detect [eQTLs](http://en.wikipedia.org/wiki/Expression_quantitative_trait_loci) jointly in multiple subgroups (e.g. tissues). Key features are to borrow information across subgroups, to explicitly model heterogeneity (qualitatively and quantitatively), and to borrow information across genes to estimate hyper-parameters from the data ("[empirical Bayes](https://en.wikipedia.org/wiki/Empirical_Bayes_method)").
 
 ## Context
 * The statistical framework was developed by Xiaoquan (William) Wen in his PhD [thesis](http://stephenslab.uchicago.edu/MSpapers/WenThesis.pdf) with [Matthew Stephens](http://stephenslab.uchicago.edu/) at the University of Chicago.
@@ -9,8 +9,8 @@ The eQtlBma package implements Bayesian statistical methods to detect [eQTLs](ht
 
 ## Download
 You can retrieve the code of the eQtlBma package by:
-* [downloading the latest tagged release](https://github.com/timflutre/eqtlbma/tags) (`.zip` or `.tar.gz`, best solution for most people);
-* or [downloading the latest version of the "master" branch](https://github.com/timflutre/eqtlbma/archive/master.zip) (`.zip`, other branches are also available, they can be less stable as they contain new, not yet published features);
+* [downloading the latest release](https://github.com/timflutre/eqtlbma/releases/latest) (`.zip` or `.tar.gz`, best solution for most people);
+* or [downloading the latest version of the "master" branch](https://github.com/timflutre/eqtlbma/archive/master.zip) (`.zip`, other branches are also available, but they can be less stable as they contain new, not yet published features);
 * or [cloning the whole repository](http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository) (useful mostly if you want to contribute to the code).
 
 ## Installation
@@ -38,22 +38,18 @@ Thanks to the GNU Build System, it's easy to access the manual of the package in
 * by opening `doc/manual_eqtlbma.pdf` with any pdf viewer (after running `make pdf`);
 * by opening `doc/manual_eqtlbma.html/index.html` with any internet browser (after running `make html`).
 
-Note that the manual doesn't describe the methods in details. Instead, read the articles cited above.
+The manual doesn't describe the methods in details. Instead, read the articles cited on top.
 
 ## Troubleshooting
-For anything related to the package, be sure first to read the manual as well as its FAQ. If this doesn't answer your question(s), you can [add an issue](https://github.com/timflutre/eqtlbma/issues) on Github or contact us directly.
+For anything related to the package, be sure first to read the manual as well as its FAQ. If this doesn't solve your problem, you can [add an issue](https://github.com/timflutre/eqtlbma/issues) on Github or send a question to the [mailing list](https://groups.google.com/forum/#!forum/eqtlbma-users).
 
 ## NEWS
 _See the [`NEWS`](https://github.com/timflutre/eqtlbma/blob/master/NEWS) file for more details._
-* v1.3 is underway (handle missing phenotypes, use OpenMP, refactor code, etc; see [dev](https://github.com/timflutre/eqtlbma/tree/dev) branch)
-* 21/11/2013: v1.2.2 (minor bug fix to version 1.2)
-* 28/10/2013: V1.2.1 (small changes to version 1.2 for Mac OS X)
-* 28/03/2013: v1.2
-* 08/02/2013: v1.1
-* 16/01/2013: v1.0 (first public release)
+Otherwise, the releases are available [here](https://github.com/timflutre/eqtlbma/releases).
+The next release, v1.3, is underway (handle missing phenotypes, use OpenMP, refactor code, etc; see [master](https://github.com/timflutre/eqtlbma/tree/master) branch).
 
 ## Authors
-* [Timothée Flutre](http://openwetware.org/wiki/User:Timothee_Flutre) (University of Chicago, INRA)
-* [Xiaoquan Wen](http://www-personal.umich.edu/~xwen/) (University of Michigan)
+* [Timothée Flutre](http://openwetware.org/wiki/User:Timothee_Flutre) (University of Chicago, now INRA)
+* [Xiaoquan Wen](http://www-personal.umich.edu/~xwen/) (University of Chicago, now University of Michigan)
 
 Please let us know if you want to substantially contribute to the code and fork the repository.
