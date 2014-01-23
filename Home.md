@@ -14,7 +14,11 @@ You can retrieve the code of the eQtlBma package by:
 * or [cloning the whole repository](http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository) (useful mostly if you want to contribute to the code).
 
 ## Installation
-On a recent [GNU/Linux](https://en.wikipedia.org/wiki/Linux) operating system, it should be straightforward to install the package with the following commands:
+On a recent [GNU/Linux](https://en.wikipedia.org/wiki/Linux) operating system, it should be straightforward to install the package.
+Starting with version 1.3, you may have first to do:
+`libtoolize; automake --add-missing; autoreconf --force`
+in order to add files specific to your system.
+And then, you can launch the usual commands:
 `tar xzvf eqtlbma-1.0.tar.gz; cd eqtlbma-1.0; ./configure; make; make check; sudo make install`
 
 If you have any trouble while doing this, it's likely not due to the package itself. Indeed, it uses the GNU Build System ([Autotools](http://www.gnu.org/software/autoconf/manual/autoconf.html#The-GNU-Build-System)) in order to be portable. Therefore, any error may rather be due to the fact that your system has versions of the Autotools that are a bit too old. For instance, installing eQtlBma works with [Autoconf](https://www.gnu.org/software/autoconf/) version >= 2.69, [Automake](https://www.gnu.org/software/automake/) >= 1.13.1, [Libtool](https://www.gnu.org/software/libtool/) >= 2.4.2 and [Texinfo](https://www.gnu.org/software/texinfo/) >= 4.8. Thus you may have to start by upgrading these softwares on your system. If you use a version of eQtlBma < 1.3, see also [this patch](https://github.com/timflutre/eqtlbma/wiki/patches-for-versions---1.3).
