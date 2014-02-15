@@ -1,5 +1,5 @@
 ## Overview
-The eQtlBma package implements Bayesian statistical methods to detect [eQTLs](http://en.wikipedia.org/wiki/Expression_quantitative_trait_loci) jointly in multiple subgroups (e.g. tissues). Key features are to borrow information across subgroups, to explicitly model heterogeneity (qualitatively and quantitatively), and to borrow information across genes to estimate hyper-parameters from the data ("[empirical Bayes](https://en.wikipedia.org/wiki/Empirical_Bayes_method)").
+The eQtlBma package implements Bayesian statistical methods to detect [eQTLs](http://en.wikipedia.org/wiki/Expression_quantitative_trait_loci) jointly in multiple subgroups (e.g. tissues). Key features are to borrow information across subgroups, to explicitly model heterogeneity (qualitatively and quantitatively), and to borrow information across genes to estimate hyper-parameters from the data ("[empirical Bayes](https://en.wikipedia.org/wiki/Empirical_Bayes_method)"). Before using the package, you can have a quick look at the [manual](https://github.com/timflutre/eqtlbma/blob/master/doc/manual_eqtlbma.pdf?raw=true).
 
 ## Context
 * The statistical framework was developed by Xiaoquan (William) Wen in his PhD [thesis](http://stephenslab.uchicago.edu/MSpapers/WenThesis.pdf) with [Matthew Stephens](http://stephenslab.uchicago.edu/) at the University of Chicago.
