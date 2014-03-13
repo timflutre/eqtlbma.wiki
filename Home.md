@@ -15,10 +15,9 @@ You can retrieve the code of the eQtlBma package by:
 
 ## Installation
 On a recent [GNU/Linux](https://en.wikipedia.org/wiki/Linux) operating system, it should be straightforward to install the package.
-First, you always start with `tar xzvf eqtlbma-1.0.tar.gz; cd eqtlbma-1.0`.
+First, you always start with `tar -xzvf eqtlbma-V.v.tar.gz; cd eqtlbma-V.v`.
 Then, starting with version 1.3, you may have to launch the following commands:
-`libtoolize; automake --add-missing; autoreconf --force`
-in order to add build files specific to your system.
+`autoreconf --install --force --symlink` in order to add build files specific to your system.
 And then, you can launch the usual commands:
 `./configure; make; make check; sudo make install` (more details below).
 
