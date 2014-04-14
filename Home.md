@@ -4,8 +4,8 @@ The eQtlBma package implements Bayesian statistical methods to detect [eQTLs](ht
 ## Context
 * The statistical framework was developed by Xiaoquan (William) Wen in his PhD [thesis](http://stephenslab.uchicago.edu/MSpapers/WenThesis.pdf) with [Matthew Stephens](http://stephenslab.uchicago.edu/) at the University of Chicago.
 * The [article](http://dx.doi.org/10.1371/journal.pgen.1003486) by Flutre _et al_ (PLoS Genetics, 2013) applied this framework on a multiple-tissue eQTL data set. It assumed at most one eQTL per gene, but also used the hierarchical model borrowing information across genes, thereby allowing to estimate the amount of eQTL sharing between subgroups.
-* See the article by Wen & Stephens (Annals of Applied Statistics, 2013) for details on the computations of the Bayes factor as well as applications on GWAS meta-analysis ([mesh](https://github.com/xqwen/mesh) software) and multi-population eQTL study (assuming at most one eQTL per gene).
-* See the article by Wen (Biometrics, to appear) for the model which still jointly analyzes several subgroups, but also allows for multiple eQTLs per gene ([sbams](https://github.com/xqwen/sbams) software).
+* See the [article](http://dx.doi.org/10.1214/13-AOAS695) by Wen & Stephens (Annals of Applied Statistics, 2014) for details on the computations of the Bayes factor as well as applications on GWAS meta-analysis ([mesh](https://github.com/xqwen/mesh) software) and multi-population eQTL study (assuming at most one eQTL per gene).
+* See the [article](http://dx.doi.org/10.1111/biom.12112) by Wen (Biometrics, 2014) for the model which still jointly analyzes several subgroups, but also allows for multiple eQTLs per gene ([sbams](https://github.com/xqwen/sbams) software).
 
 ## Download
 You can retrieve the code of the eQtlBma package by:
