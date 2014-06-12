@@ -42,7 +42,7 @@ Thanks to the GNU Build System, it's easy to access the manual of the package in
 * by opening `doc/manual_eqtlbma.pdf` with any pdf viewer (after running `make pdf`);
 * by opening `doc/manual_eqtlbma.html/index.html` with any internet browser (after running `make html`).
 
-The manual doesn't describe the methods in details. Instead, read the articles cited on top.
+The manual has a tutorial (simulating data with R >= 3.0), but doesn't describe the methods in details. Instead, read the articles cited on top.
 
 ## Troubleshooting
 For anything related to the package, be sure first to read the manual as well as its FAQ. If this doesn't solve your problem, you can [add an issue](https://github.com/timflutre/eqtlbma/issues) on Github or send a question to the [mailing list](https://groups.google.com/forum/#!forum/eqtlbma-users).
@@ -50,7 +50,7 @@ For anything related to the package, be sure first to read the manual as well as
 ## NEWS
 _See the [`NEWS`](https://github.com/timflutre/eqtlbma/blob/master/NEWS) file for more details._
 Otherwise, the releases are available [here](https://github.com/timflutre/eqtlbma/releases).
-The next release, v1.3, is underway (handle missing phenotypes, use OpenMP, refactor code, etc; see [master](https://github.com/timflutre/eqtlbma/tree/master) branch).
+The next release, v1.3, is underway (handle missing phenotypes, use OpenMP, refactor code, add tutorial, etc; see [master](https://github.com/timflutre/eqtlbma/tree/master) branch).
 
 ## Authors
 * [Timothée Flutre](http://openwetware.org/wiki/User:Timothee_Flutre) (University of Chicago, now INRA)
