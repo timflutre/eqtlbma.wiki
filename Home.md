@@ -29,7 +29,7 @@ Then, if you still get an error, it's maybe because you didn't provide enough op
 * If you installed a new version of ZLIB or GSL in a custom location (e.g. in /usr/local/lib), you can specify it during the installation: `./configure LDFLAGS=-L/usr/local/lib`.
 * If you want to run the tests successfully with `make check`, you will need [R](http://www.r-project.org/) >= 2.15 (notably for `paste0`).
 
-For [Arch Linux](https://www.archlinux.org/) users, note that [Mike Dacre](http://michaeldacre.com/) maintains the official releases of eQtlBma in the [package system](https://aur.archlinux.org/packages/eqtlbma/).
+For [Arch Linux](https://www.archlinux.org/) users, note that [Mike Dacre](http://michaeldacre.com/) maintains the releases of eQtlBma for the official [package repository](https://aur.archlinux.org/packages/eqtlbma/).
 
 ## Portability
 The compilation and installation of the package should work well on any GNU/Linux system (say, a computer cluster under Red Hat, a laptop under Ubuntu, etc).
