@@ -101,8 +101,9 @@ sudo make install
 ```Shell
 cd ~/src_ext
 curl -o eqtlbma-1.2.1.tar.gz -L https://github.com/timflutre/eqtlbma/archive/v1.2.1.tar.gz
-tar xzvf eqtlbma-1.2.1.tar.gz
-cd eqtlbma-1.2.1
+# or: wget -O master.zip https://github.com/timflutre/eqtlbma/archive/master.zip
+tar xzvf eqtlbma-1.2.1.tar.gz; cd eqtlbma-1.2.1/
+# or: unzip master.zip; cd eqtlbma-master/
 /usr/local/bin/autoreconf --force
 ./configure AUTOCONF=/usr/local/bin/autoconf AUTOMAKE=/usr/local/bin/automake LDFLAGS="-L/usr/local/lib"
 make
