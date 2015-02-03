@@ -52,7 +52,6 @@ For anything related to the package, be sure first to read the manual as well as
 ## NEWS
 _See the [`NEWS`](https://github.com/timflutre/eqtlbma/blob/master/NEWS) file for more details._
 Otherwise, the releases are available [here](https://github.com/timflutre/eqtlbma/releases).
-The next release, v1.3, is underway (handle missing phenotypes, use OpenMP, refactor code, add tutorial, etc; see [master](https://github.com/timflutre/eqtlbma/tree/master) branch).
 
 ## Authors
 * [Timothée Flutre](http://openwetware.org/wiki/User:Timothee_Flutre) (University of Chicago, now INRA)
