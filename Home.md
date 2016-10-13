@@ -27,7 +27,7 @@ Then, if you still get an error, it's maybe because you didn't provide enough op
 
 * If you don't have administrator rights on the machine, you can install the package in your own home: `./configure --prefix=$HOME`.
 * If you installed a new version of ZLIB or GSL in a custom location (e.g. in /usr/local/lib), you can specify it during the installation: `./configure LDFLAGS=-L/usr/local/lib`.
-* If you want to run the tests successfully with `make check`, you will need [R](http://www.r-project.org/) >= 2.15 (notably for `paste0`).
+* If you want to run all tests successfully with `make check`, you will need [R](http://www.r-project.org/) > 3.2.1 (see issue #23).
 
 ## Portability
 The compilation and installation of the package should work well on any GNU/Linux system (say, a computer cluster under Red Hat, a laptop under Ubuntu, etc).
