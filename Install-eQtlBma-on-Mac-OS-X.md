@@ -24,4 +24,6 @@ The instructions below assume that you are using Homebrew. Bear in mind that the
   CPPFLAGS="-I/usr/local/include -I/usr/local/opt/zlib/include"
 ```
 
+These installation instructions are based on [a previous discussion](https://github.com/timflutre/eqtlbma/issues/24).
+
 The documentation is available in doc/manual_eqtlbma.pdf.
