@@ -17,7 +17,7 @@ You can retrieve the code of the eQtlBma package by:
 
 On a recent [GNU/Linux](https://en.wikipedia.org/wiki/Linux) operating system, it should be straightforward to install the package.
 
-For Mac OS X, refer also to [these installation instructions](Install eQtlBma on Mac OS). 
+For Mac OS X, refer also to [these installation instructions](Install eQtlBma on Mac OS X). 
 
 First, you always start with `tar -xzvf eqtlbma-V.v.tar.gz; cd eqtlbma-V.v`.
 Then, starting with version 1.3, you may have to launch the following commands:
