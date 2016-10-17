@@ -1,4 +1,4 @@
-The eQtlBma package can be compiled and installed on Mac OS X, but usually you first need to install other tools. This page describes what I (TF) had to do to make it work.
+The eQtlBma package can be compiled and installed on Mac OS X. Because several of the libraries and software installed natively in Mac OS X are incompatible with the current eQtlBma implementation, you will likely have to re-install some of these software packages and libraries. To facilitate this process of installing different library/software versions, we *highly* recommend using [Homebrew](http://brew.sh), which was developed specifically for this purpose.
 
 1) install [XCode](https://developer.apple.com/xcode/) to get the gcc compiler as well as other tools. Apple requires you to register on their website before being allowed to download XCode. The package itself is quite big. Once the install is done, open a terminal and run "gcc --version". Check also for "curl --version".
 
