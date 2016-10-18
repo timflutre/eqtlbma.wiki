@@ -1,6 +1,6 @@
 The eQtlBma package can be compiled and installed on Mac OS X. Because several of the libraries and software installed natively in Mac OS X are incompatible with the current eQtlBma implementation, you will likely have to re-install some of these software packages/libraries. To facilitate this process of installing different library/software versions, we *highly* recommend using [Homebrew](http://brew.sh). 
 
-The instructions below assume that you are using Homebrew. Bear in mind that the exact installation steps may be slightly different depending on the version of Mac OS X and Homebrew you are using. (Most recently, we confirmed that these steps work on a MacBook running Mac OS X 10.11.6, XCode 8.0 and Homebrew 1.0.7.) Homebrew, in particular, seems to be in a constant state of evolution. Please post an Issue if you experience any problems with the installation steps provided here.
+The instructions below assume that you are using Homebrew. Bear in mind that the exact installation steps may be slightly different depending on the version of Mac OS X and Homebrew you are using. (Most recently, we confirmed that these steps work on a MacBook running Mac OS X 10.11.6, XCode 8.0 and Homebrew 1.0.7.) Homebrew, in particular, seems to be in a constant state of evolution. Please [post an issue](https://github.com/timflutre/eqtlbma/issues) if you experience any problems with the installation steps provided here.
 
 1. Install [XCode](https://developer.apple.com/xcode), then install the command-line tools: `xcode-select --install`. 
 
