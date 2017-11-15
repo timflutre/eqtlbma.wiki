@@ -30,7 +30,7 @@ If you have any trouble while doing this, it's likely not due to the package its
 Then, if you still get an error, it's maybe because you didn't provide enough options required for a successful compilation and linking of the code, e.g. when the [GSL](http://www.gnu.org/software/gsl/) >= 1.15 and/or [ZLIB](http://www.zlib.net/) >= v1.2.6 are not found. You can also read the [`INSTALL`](https://github.com/timflutre/eqtlbma/blob/master/INSTALL) file, and look at the tips below:
 
 * If you don't have administrator rights on the machine, you can install the package in your own home: `./configure --prefix=$HOME`.
-* If you installed a new version of ZLIB or GSL in a custom location (e.g. in /usr/local/lib), you can specify it during the installation: `./configure LDFLAGS=-L/usr/local/lib`.
+* If you installed a new version of ZLIB or GSL in a custom location (e.g. in /usr/local/lib), you can specify it during the installation: `./configure CXXFLAGS="-I$HOME/include" LDFLAGS="-L$HOME/lib -Wl,-rpath -Wl,$HOME/lib"`.
 * If you want to run all tests successfully with `make check`, you will need [R](http://www.r-project.org/) > 3.2.1, and possibly R >= 3.3.0 (see [issue #23](https://github.com/timflutre/eqtlbma/issues/23)).
 
 ## Portability
