@@ -16,8 +16,9 @@ You can retrieve the code of the eQtlBma package by:
 ## Installation
 
 On a recent [GNU/Linux](https://en.wikipedia.org/wiki/Linux) operating system, it should be straightforward to install the package.
+For Mac OS X, refer also to [these installation instructions](https://github.com/timflutre/eqtlbma/wiki/Install-eQtlBma-on-Mac-OS-X).
 
-For Mac OS X, refer also to [these installation instructions](Install eQtlBma on Mac OS X). 
+Note that, most importantly, the package requires [ZLIB](http://www.zlib.net/) >= v1.2.6 as well as the [GSL](http://www.gnu.org/software/gsl/) <= 1.16 or >= 2.3 (the versions in between are not supported).
 
 First, you always start with `tar -xzvf eqtlbma-V.v.tar.gz; cd eqtlbma-V.v`.
 Then, starting with version 1.3, you may have to launch the following commands:
@@ -27,7 +28,7 @@ And then, you can launch the usual commands:
 
 If you have any trouble while doing this, it's likely not due to the package itself. Indeed, it uses the GNU Build System ([Autotools](http://www.gnu.org/software/autoconf/manual/autoconf.html#The-GNU-Build-System)) in order to be portable. Therefore, any error may rather be due to the fact that your system has versions of the Autotools that are a bit too old. For instance, installing eQtlBma works with [GCC](https://gcc.gnu.org/) version >= 4.7, [Autoconf](https://www.gnu.org/software/autoconf/) version >= 2.69, [Automake](https://www.gnu.org/software/automake/) >= 1.13.1, [Libtool](https://www.gnu.org/software/libtool/) >= 2.4.2 and [Texinfo](https://www.gnu.org/software/texinfo/) >= 4.8. Thus you may have to start by upgrading these softwares on your system. If you use a version of eQtlBma < 1.3, see also [this patch](https://github.com/timflutre/eqtlbma/wiki/patches-for-versions---1.3).
 
-Then, if you still get an error, it's maybe because you didn't provide enough options required for a successful compilation and linking of the code, e.g. when the [GSL](http://www.gnu.org/software/gsl/) >= 1.15 and/or [ZLIB](http://www.zlib.net/) >= v1.2.6 are not found. You can also read the [`INSTALL`](https://github.com/timflutre/eqtlbma/blob/master/INSTALL) file, and look at the tips below:
+Then, if you still get an error, it's maybe because you didn't provide enough options required for a successful compilation and linking of the code, e.g. when the [GSL](http://www.gnu.org/software/gsl/) <= 1.16 or >= 2.3, and/or [ZLIB](http://www.zlib.net/) >= v1.2.6, are not found. You can also read the [`INSTALL`](https://github.com/timflutre/eqtlbma/blob/master/INSTALL) file, and look at the tips below:
 
 * If you don't have administrator rights on the machine, you can install the package in your own home: `./configure --prefix=$HOME`.
 * If you installed a new version of ZLIB or GSL in a custom location (e.g. in /usr/local/lib), you can specify it during the installation: `./configure CXXFLAGS="-I$HOME/include" LDFLAGS="-L$HOME/lib -Wl,-rpath -Wl,$HOME/lib"`.
